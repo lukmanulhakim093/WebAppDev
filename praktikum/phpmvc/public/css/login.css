@@ -1,0 +1,59 @@
+body {
+            background-color: #f4f7fb;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar-brand {
+            font-size: 24px;
+            font-weight: bold;
+            color: #0d6efd;
+        }
+
+        .login-container {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding: 40px 0;
+        }
+
+        .login-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+
+        .login-info {
+            background: linear-gradient(135deg, #0d6efd, #084298);
+            color: white;
+            padding: 50px 35px;
+        }
+
+        .login-info h2 {
+            font-weight: bold;
+        }
+
+        .login-form {
+            padding: 50px 40px;
+            background: white;
+        }
+
+        .form-control {
+            padding: 12px;
+        }
+
+        .btn-login {
+            padding: 12px;
+            font-weight: bold;
+        }
+
+        .login-icon {
+            font-size: 75px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background: #212529;
+            color: white;
+            padding: 15px;
+        }

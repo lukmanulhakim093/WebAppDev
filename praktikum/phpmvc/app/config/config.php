@@ -1,7 +1,8 @@
 <?php 
 
 // Membuat konstan URL Path
-define('BASEURL', 'http://localhost/phpmvc/public');
+define('BASEURL', 'http://localhost/edulms-dev/praktikum/phpmvc/public');
+				   
 
 // Membuat konstan string koneksi ke basis data
 define('DB_HOST', 'localhost');

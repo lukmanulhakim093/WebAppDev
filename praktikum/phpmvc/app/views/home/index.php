@@ -161,11 +161,11 @@
 
             <div class="ms-lg-3 mt-3 mt-lg-0">
 
-                <a href="login.html" class="btn btn-outline-primary">
+                <a href="<?= BASEURL; ?>/login/index" class="btn btn-outline-primary">
                     Login
                 </a>
 
-                <a href="register.html" class="btn btn-primary">
+                <a href="<?= BASEURL; ?>/register/index" class="btn btn-primary">
                     Daftar
                 </a>
 
@@ -201,7 +201,7 @@
                     Jelajahi Kursus
                 </a>
 
-                <a href="register.php" class="btn btn-outline-light btn-lg mt-3">
+                <a href="<?= BASEURL; ?>/register.php" class="btn btn-outline-light btn-lg mt-3">
                     Mulai Belajar
                 </a>
 
@@ -310,7 +310,7 @@
 
                                 <hr>
 
-                                <a href="detail_kursus.php?id=<?= (int)$item['id'] ?>"
+                                <a href="<?= BASEURL; ?>/detail_kursus.php?id=<?= (int)$item['id'] ?>"
                                     class="btn btn-primary w-100">
                                     Lihat Kursus
                                 </a>
@@ -340,7 +340,7 @@
          <!-- TOMBOL LIHAT SEMUA KURSUS -->
         <div class="text-center mt-5">
 
-            <a href="<?= BASEURL; ?>/Jelajahi_kursus"
+            <a href="<?= BASEURL; ?>/Jelajahi_kursus/index"
                class="btn btn-outline-primary btn-lg">
 
                 Lihat Semua Kursus
@@ -445,7 +445,7 @@
             Bergabunglah dan tingkatkan kemampuan Anda bersama kami.
         </p>
 
-        <a href="register.php" class="btn btn-light btn-lg mt-3">
+        <a href="<?= BASEURL; ?>/register.php" class="btn btn-light btn-lg mt-3">
             Daftar Sekarang
         </a>
 

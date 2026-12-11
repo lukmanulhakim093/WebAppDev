@@ -44,19 +44,19 @@
             <ul class="navbar-nav ms-auto">
 
                 <li class="nav-item">
-                    <a href="mahasiswa.php" class="nav-link">
+                    <a href="<?= BASEURL; ?>/mahasiswa/index" class="nav-link">
                         Dashboard
                     </a>
                 </li>
 
                 <li class="nav-item">
-                    <a href="<?= BASEURL; ?>/jelajahi_kursus" class="nav-link active">
+                    <a href="<?= BASEURL; ?>/jelajahi_kursus/index" class="nav-link active">
                         Jelajahi Kursus
                     </a>
                 </li>
 
                 <li class="nav-item">
-                    <a href="kursus_saya.php" class="nav-link">
+                    <a href="<?= BASEURL; ?>/kursus_saya/index" class="nav-link">
                         Kursus Saya
                     </a>
                 </li>
@@ -64,7 +64,7 @@
                 <?php if ($user_id): ?>
 
                     <li class="nav-item">
-                        <a href="logout.php" class="nav-link">
+                        <a href="<?= BASEURL; ?>/logout/index" class="nav-link">
                             Keluar
                         </a>
                     </li>
@@ -72,7 +72,7 @@
                 <?php else: ?>
 
                     <li class="nav-item">
-                        <a href="login.php" class="nav-link">
+                        <a href="<?= BASEURL; ?>/login/index" class="nav-link">
                             Login
                         </a>
                     </li>
@@ -295,7 +295,7 @@
 
                             <div class="mt-auto">
 
-                                <a href="detail_kursus.php?id=<?= $kursus['id'] ?>"
+                                <a href="<?= BASEURL; ?>/detail_kursus/index/<?= $kursus['id'] ?>"
                                    class="btn btn-outline-primary w-100 mb-2">
 
                                     <i class="bi bi-info-circle me-1"></i>
